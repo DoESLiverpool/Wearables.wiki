@@ -4,7 +4,7 @@
 
 The group work on a variety of projects from decorative pieces using sewable LEDs to personal health monitors incorporating biometric sensors.
 
-![Neopixels sewn in to cloth](https://github.com/DoESLiverpool/Wearables/blob/master/img/cloth-wearable.png) ![Conductive thread and wool](https://github.com/DoESLiverpool/Wearables/blob/master/img/img/conductive-yarn.png)
+![Neopixels sewn in to cloth](https://github.com/DoESLiverpool/Wearables/blob/master/img/cloth-wearable.png) ![Conductive thread and wool](https://github.com/DoESLiverpool/Wearables/blob/master/img/conductive-yarn.png)
 
 _Left: Flashing neopixels (LED lights) sewn in to cloth. Right: Conductive thread and wool._
 
