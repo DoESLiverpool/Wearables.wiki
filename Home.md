@@ -4,7 +4,7 @@
 
 The group work on a variety of projects from decorative pieces using sewable LEDs to personal health monitors incorporating biometric sensors.
 
-![Neopixels sewn in to cloth](./img/cloth-wearable.png) ![Conductive thread and wool](./img/conductive-yarn.png)
+![Neopixels sewn in to cloth](../img/cloth-wearable.png) ![Conductive thread and wool](./img/conductive-yarn.png)
 
 _Left: Flashing neopixels (LED lights) sewn in to cloth. Right: Conductive thread and wool._
 
