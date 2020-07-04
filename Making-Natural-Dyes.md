@@ -40,7 +40,7 @@ Onion skins collected over several weeks:
 ![](https://github.com/DoESLiverpool/Wearables/blob/master/img/onion_skins.jpg)
 
 Onion skin liquor after being simmered for several hours and then sieved:
-![](https://github.com/DoESLiverpool/Wearables/img/Natural-Dyes/onion_skins_liquor.jpg)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/onion_skins_liquor.jpg)
 
 Top after being simmered with the onion skin liquor, then washed on a gentle program with a cup of salt and non-bio detergent:
 ![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/onions_skins_top.jpg)
@@ -56,16 +56,16 @@ Substrate (~1m^2): Cotton calico had previously been washed on a full cycle with
 The cotton was drained and left damp immediately before the hot dye liquor was strained and poured over the fabric. Fabric agitated for ~10mins and left to steep for 7-8 hrs with agitation every hr or so. Once pulled it was immediately rinsed by hand using cool water and mild detergent until water ran clear.
 
 Colour of dye liquor after 2hrs:
-![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/Avo_Dye_Snap_1.JPG)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/Avo_Dye_Snap_1.JPG)
 
 Straight after being pulled from the bath:
-![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/Avo_Dye_Snap_2.JPG)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/Avo_Dye_Snap_2.JPG)
 
 After cool rinse using mild detergent:
-![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/Avo_Dye_Snap_3.JPG)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/Avo_Dye_Snap_3.JPG)
 
 Once dried next to undyed cotton:
-![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/Avo_Dye_Snap_4.JPG)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/Avo_Dye_Snap_4.JPG)
 
 #### Jackie - Turmeric on woven cotton calico (12/05/20)
 
@@ -76,18 +76,18 @@ I simmered around 2 cups of turmeric powder in water for around 4 hours.
 I then ironed the cotton calico fabric in various patterns and secured it with wide elastic bands before simmering it in the dye liquor for around an hour. After rinsing the fabric parcels under a tap, I removed the elastic bands, then washed the fabric on a gentle program with non-bio detergent and salt.
 
 Simmering turmeric:
-![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/turmeric_cooking.jpg)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/turmeric_cooking.jpg)
 
 Simmering cloth parcels:
-![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/cloth_parcels_turmeric_cooking.jpg)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/cloth_parcels_turmeric_cooking.jpg)
 
 Different tie-dye patterns achieved:
-![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/turmeric_tie_dye_1.jpg)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/turmeric_tie_dye_1.jpg)
 
-![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/turmeric_tie_dye_2.jpg)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/turmeric_tie_dye_2.jpg)
 
-![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/turmeric_tie_dye_3.jpg)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/turmeric_tie_dye_3.jpg)
 
 I left a plain piece of fabric in the dye liquor for a longer period of time and got a much darker effect. I'm going to leave this piece in the sun to see how fast the dye fades:
-![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/darker_turmeric_dye.jpg)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/darker_turmeric_dye.jpg)
 
