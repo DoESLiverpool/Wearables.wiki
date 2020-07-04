@@ -43,7 +43,7 @@ Onion skin liquor after being simmered for several hours and then sieved:
 ![](https://github.com/DoESLiverpool/Wearables/blob/master/img/onion_skins_liquor.jpg)
 
 Top after being simmered with the onion skin liquor, then washed on a gentle program with a cup of salt and non-bio detergent:
-![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/onions_skins_top.jpg)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/onions_skins_top.jpg)
 
 #### Louisa - Avo dye on woven cotton calico (take 1, 10/05/20)
 
@@ -95,11 +95,11 @@ I left a plain piece of fabric in the dye liquor for a longer period of time and
 
 I bought a [mordant pack](https://www.georgeweil.com/materials/dyes/mordants-assistants/fibrecrafts-mordant-pack) and [natural dye kit](https://www.georgeweil.com/kits-packs/dyeing/fibrecrafts-natural-dye-kit) from [George Weil Fine Art and Craft Supplies](https://www.georgeweil.com/). It seems a bit like cheating, perhaps we should just be using stuff we can find ourselves! I'm hoping it will give us a good start in knowing what works and what doesn't. The natural dye kit also contained wool, so that gave me something else to try out.
 
-![Wool from the kit](https://github.com/DoESLiverpool/Wearables/blob/master/img/undyed_wool.jpg)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/undyed_wool.jpg)
 
 I started by mordanting the wool with alum, following the instructions in the kit (dissolve 50g alum and 10g cream of tartar in boiling water for each 250g dry weight of wool, add the wool and simmer for 45 minutes). I then simmered some of the wool with a small amount of Alkanet:
 
-![Wool simmering in Alkanet solution](https://github.com/DoESLiverpool/Wearables/blob/master/img/wool_simmering_alkanet.JPG)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/wool_simmering_alkanet.JPG)
 
 I then tried some of the natural dyes in the kit on the wool and on some of the calico I'd treated with soy milk earlier. Although some of the colours looked pretty exciting while being boiled, in general the outcome was more browns, although with slightly more depth of colour.
 
