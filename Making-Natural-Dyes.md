@@ -94,7 +94,7 @@ I left a plain piece of fabric in the dye liquor for a longer period of time and
 #### Jackie - Experimenting with natural dyes and mordants from a kit, laser engraving fabric and my second attempt with onion skins (04/07/20)
 
 I bought a [mordant pack](https://www.georgeweil.com/materials/dyes/mordants-assistants/fibrecrafts-mordant-pack) and [natural dye kit](https://www.georgeweil.com/kits-packs/dyeing/fibrecrafts-natural-dye-kit) from [George Weil Fine Art and Craft Supplies](https://www.georgeweil.com/). It seems a bit like cheating, perhaps we should just be using stuff we can find ourselves! I'm hoping it will give us a good start in knowing what works and what doesn't. The natural dye kit also contained wool, so that gave me something else to try out.
-
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/Avo_Dye_Snap_2.JPG)
 ![](https://github.com/DoESLiverpool/Wearables/blob/master/img/undyed_wool.jpg)
 
 I started by mordanting the wool with alum, following the instructions in the kit (dissolve 50g alum and 10g cream of tartar in boiling water for each 250g dry weight of wool, add the wool and simmer for 45 minutes). I then simmered some of the wool with a small amount of Alkanet:
