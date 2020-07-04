@@ -91,16 +91,52 @@ Different tie-dye patterns achieved:
 I left a plain piece of fabric in the dye liquor for a longer period of time and got a much darker effect. I'm going to leave this piece in the sun to see how fast the dye fades:
 ![](https://github.com/DoESLiverpool/Wearables/blob/master/img/darker_turmeric_dye.jpg)
 
-#### Jackie - Experimenting with natural dyes and mordants from a kit, laser engraving fabric and my second attempt with onion skins (04/07/20)
+#### Jackie - Experimenting with natural dyes and mordants from a kit, rhubarb leaves, laser engraving fabric and my second attempt with onion skins (04/07/20)
 
 I bought a [mordant pack](https://www.georgeweil.com/materials/dyes/mordants-assistants/fibrecrafts-mordant-pack) and [natural dye kit](https://www.georgeweil.com/kits-packs/dyeing/fibrecrafts-natural-dye-kit) from [George Weil Fine Art and Craft Supplies](https://www.georgeweil.com/). It seems a bit like cheating, perhaps we should just be using stuff we can find ourselves! I'm hoping it will give us a good start in knowing what works and what doesn't. The natural dye kit also contained wool, so that gave me something else to try out.
-![](https://github.com/DoESLiverpool/Wearables/blob/master/img/Avo_Dye_Snap_2.JPG)
+
 ![](https://github.com/DoESLiverpool/Wearables/blob/master/img/undyed_wool.jpg)
 
 I started by mordanting the wool with alum, following the instructions in the kit (dissolve 50g alum and 10g cream of tartar in boiling water for each 250g dry weight of wool, add the wool and simmer for 45 minutes). I then simmered some of the wool with a small amount of Alkanet:
 
 ![](https://github.com/DoESLiverpool/Wearables/blob/master/img/wool_simmering_alkanet.JPG)
 
-I then tried some of the natural dyes in the kit on the wool and on some of the calico I'd treated with soy milk earlier. Although some of the colours looked pretty exciting while being boiled, in general the outcome was more browns, although with slightly more depth of colour.
+Ross gave me some rhubarb leaves, which we'd heard made a good mordant and possibly a dye.
 
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/rhubarb_leaves.jpg)
+
+I boiled the rhubarb leaves for around an hour and then simmered some soy milk treated cotton calico. The result was a pale but quite attractive greenish yellow:
+
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/rhubarb_dyed_cotton.jpg)
+
+Not attractive enough to keep though! I dyed cotton with and without rhubarb using logwood from the kit to see whether it made any difference as a mordant. It did:
+
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/logwoodwithrhubarb.jpeg)
+
+I'd say rhubarb leaves deserve more experimentation! Logwood too; it looked a beautiful deep pink colour while simmering, but I read that adding cream of tartar would "brighten the colour". I added some and it turned brown. It's dyed my kitchen sink a pretty and persistent dark blue colour though, so it's obviously got potential.
+
+Laura suggested laser etching some fabric to see if that made any difference to dye uptake. I etched a triangle pattern on some cotton calico:
+
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/laser_etching.jpg)
+
+At this stage I'd collected a large quantity of red and brown onion skins, plus some garlic skins so I decided to have another go with those. The results were a lot darker than on my previous attempt. I was surprised to see that the etched areas were lighter than the main fabric - we're guessing that the etching might have removed some of the soy milk treated surface, but it would be good to hear other ideas.
+
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/onion_dye_etch.jpg)
+
+I also dyed some of the wool, amazing! Photo also shows the alkanet dyed wool which is just ok:
+
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/onion_alkanet.jpg)
+
+
+There was quite a lot of onion liquor, so I did some more tie-dye, using thin wire to tie the fabric:
+
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/wire_wrapping.jpg)
+
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/wire_wrapped_onion_dyed.jpg)
+
+Finally (this is about 3 weeks worth of fabric dyeing!), I dyed some wool and fabric with elderberries - I used 50g which should have given a darker shade. Although the final result was relatively pale, the grey colour on the cotton is really nice, and goes well with turmeric yellow:
+
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/elderberry_on_cotton_and_wool.jpg)
+
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/elderberry_etch.jpg)
 
