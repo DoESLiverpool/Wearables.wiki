@@ -91,3 +91,10 @@ Different tie-dye patterns achieved:
 I left a plain piece of fabric in the dye liquor for a longer period of time and got a much darker effect. I'm going to leave this piece in the sun to see how fast the dye fades:
 ![](https://github.com/DoESLiverpool/Wearables/blob/master/img/darker_turmeric_dye.jpg)
 
+#### Jackie - Experimenting with natural dyes and mordants from a kit, laser engraving fabric and my second attempt with onion skins (04/07/20)
+
+I bought a [mordant pack](https://www.georgeweil.com/materials/dyes/mordants-assistants/fibrecrafts-mordant-pack) and [natural dye kit](https://www.georgeweil.com/kits-packs/dyeing/fibrecrafts-natural-dye-kit) from [George Weil Fine Art and Craft Supplies](https://www.georgeweil.com/). It seems a bit like cheating, perhaps we should just be using stuff we can find ourselves! I'm hoping it will give us a good start in knowing what works and what doesn't. The natural dye kit also contained wool, so that gave me something else to try out.
+
+I started by mordanting the wool with alum, following the instructions in the kit (dissolve 50g alum and 10g cream of tartar in boiling water for each 250g dry weight of wool, add the wool and simmer for 45 minutes).
+
+I then tried some of the natural dyes in the kit on the wool and on some of the calico I'd treated with soy milk earlier.
