@@ -37,7 +37,7 @@ Here's some useful links, hints and tips, followed by a list of our own experime
 I collected onion skins and simmered them in water for a few hours, then sieved and used the resulting liquid to dye an old white top.
 
 Onion skins collected over several weeks:
-![](https://github.com/DoESLiverpool/somebody-should/blob/master/images/Wearable-Technology-Group/Natural-Dyes/onion_skins.jpg)
+![](https://github.com/DoESLiverpool/Wearables/master/img/onion_skins.jpg)
 
 Onion skin liquor after being simmered for several hours and then sieved:
 ![](https://github.com/DoESLiverpool/Wearables/master/img/Natural-Dyes/onion_skins_liquor.jpg)
@@ -47,7 +47,7 @@ Top after being simmered with the onion skin liquor, then washed on a gentle pro
 
 #### Louisa - Avo dye on woven cotton calico (take 1, 10/05/20)
 
-Note: Avo skins and pits are high in tannins and therefore a mordant isn't required when dying animal proteins (wool/silk) however when dying cotton it may be difficult to achieve deeper shades without the use of an additional mordant (such as a soya milk pre-treatment).
+Note: Avo skins and pits are high in tannins and therefore a mordant isn't required when dying animal proteins (wool/silk) however when dying cotton it may be difficult to achieve deeper shades without the use of an additioal mordant (such as a soya milk pre-treatment).
 
 Dye liquor: 5 whole pits and crushed skins (4 of which had been dried then frozen, 1 fresh and organic) brought to the boil and left just below a simmer w. 3 litres of water for ~2hrs
 
