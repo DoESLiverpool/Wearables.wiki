@@ -97,4 +97,6 @@ I bought a [mordant pack](https://www.georgeweil.com/materials/dyes/mordants-ass
 
 I started by mordanting the wool with alum, following the instructions in the kit (dissolve 50g alum and 10g cream of tartar in boiling water for each 250g dry weight of wool, add the wool and simmer for 45 minutes).
 
-I then tried some of the natural dyes in the kit on the wool and on some of the calico I'd treated with soy milk earlier.
+I then tried some of the natural dyes in the kit on the wool and on some of the calico I'd treated with soy milk earlier. Although some of the colours looked pretty exciting while being boiled, in general the outcome was more browns, although with slightly more depth of colour.
+
+
