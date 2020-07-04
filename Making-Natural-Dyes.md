@@ -37,7 +37,7 @@ Here's some useful links, hints and tips, followed by a list of our own experime
 I collected onion skins and simmered them in water for a few hours, then sieved and used the resulting liquid to dye an old white top.
 
 Onion skins collected over several weeks:
-![](https://github.com/DoESLiverpool/Wearables/img/onion_skins.jpg)
+![](https://github.com/DoESLiverpool/Wearables/blob/master/img/onion_skins.jpg)
 
 Onion skin liquor after being simmered for several hours and then sieved:
 ![](https://github.com/DoESLiverpool/Wearables/img/Natural-Dyes/onion_skins_liquor.jpg)
