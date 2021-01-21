@@ -6,7 +6,7 @@ Related pages:
  
  * [Bio Blog Summer 2018](https://github.com/DoESLiverpool/Wearables/wiki/Bio-Blog-Summer-2018)
  * [Bio Blog 2019](https://github.com/DoESLiverpool/Wearables/wiki/Bio-Blog-2019)
- * [Materiom Experiments](https://github.com/DoESLiverpool/Wearables/wiki/BioMaterial-Blog-Cork-Agar-Starch-Composite)
+ * [Materiom Experiments](https://github.com/DoESLiverpool/Wearables/wiki/BioMaterial-Blog-Cork-Agar-Starch-Composite-Experiments)
  * [Making Natural Dyes](https://github.com/DoESLiverpool/Wearables/wiki/Making-Natural-Dyes)
 
 ![First Experiments Scoby Doby DoES!](http://domesticscience.org.uk/wearables/ScobyDobyDoES.png)
