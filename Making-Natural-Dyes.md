@@ -146,8 +146,6 @@ Finally (this is about 3 weeks worth of fabric dyeing!), I dyed some wool and fa
  * [Dyeing with Spirolina green algae](https://theplanthunter.com.au/culture/fabric-dyeing-with-algae/)
  * Hibiscus Flowers pink, add acid (lemon) to go blue
  * Oak galls Marble potato galls...making inks from oak galls, the original `tannin` from medieval `tanning` times, the 'galls' are easier to pick (and trade) dont harm the tree. People add ferrous sulphate or ferrous dioxide (rust) to fix and stain this into black
-
-Wasps larvae roll in oak galls are interesting: 2 types small wasps chooses a tree lays eggs on root system then births a different wasp who leaves another set of eggs. Fascinating co-dependance
-
-https://www.rhs.org.uk/advice/profile?pid=803
+   * [Biology of Oak galls](https://www.rhs.org.uk/advice/profile?pid=803)
+   * [Dyeing with Oak Galls & Rust](https://peggyosterkamp.com/2015/07/boros-dying-oak-galls/)
 
