@@ -20,14 +20,15 @@ Check the [calendar](http://doesliverpool.com/calendar/) if in doubt.
 
 ### How to contact us?
 
-* Twitter: [`@laura_pullig`](https://twitter.com/laura_pullig) or [`@jackie_pease`](https://twitter.com/jackie_pease) or [`@DoESLiverpool`](https://twitter.com/doesliverpool)
+* Twitter: [`@laura_pullig`](https://twitter.com/laura_pullig) or [`@jackie_pease`](https://twitter.com/jackie_pease) or [`@DoESLiverpool`](https://twitter.com/doesliverpool) or [`@cheapjack`](https://twitter.com/cheapjack)
 * Email: [`hello@doesliverpool.com`](mailto:hello@doesliverpool.com)
 * Google Group: [`does-liverpool`](https://groups.google.com/forum/#!forum/does-liverpool)
 
-### What are we currently doing?
+### What Have We Been Doing?
 
-Some of the projects our group is currently working on are listed below, and we'd love to see any projects you're working on too!
+Some of the projects our group have worked on recently are listed below, and we'd love to see any projects you're working on too!
 
+* [Ecodress](https://www.instagram.com/p/CQMNT5ZsWwa/) Made with Jackie, @poppygerrard_x and [`@kassimaker`](https://instagram.com/kassimaker) using quality street packaging and other recycled plastic and thread
 * [Making Natural Dyes](https://github.com/DoESLiverpool/somebody-should/wiki/Making-Natural-Dyes) This is our current low tech lockdown activity (as we can't easily get at our ESPs and neopixels at the moment). It's cheap and easy to join in and has lots of potential uses
 * [BioMaterials](https://github.com/DoESLiverpool/somebody-should/wiki/Bio-Materials) A sub group of the Wearable group looking into DIY bio-tech
 * [Wearable Tech Workshops](https://github.com/DoESLiverpool/WearableTechBadgeWorkshop) Workshop introducing Wearable tech with 555 timers and ESP8266/32 and fabric switches with Laura, Jackie & Ross
